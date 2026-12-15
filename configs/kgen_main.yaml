@@ -24,7 +24,7 @@ max_tokens: 1500
 num_ctx: 16384
 keep_alive: -1
 warmup: true
-concurrent_activity: "ollama pull llama3.1:8b was running in parallel"
+concurrent_activity: "none; Docker and virtual machines closed, no other Ollama use"
 timeout_s: 600
 prompt_version: v3
 max_repair_rounds: 3
