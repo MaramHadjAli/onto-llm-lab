@@ -110,12 +110,16 @@ def kgen_run(
 @kgen_app.command("recompute")
 def kgen_recompute(
     source: Annotated[Path, typer.Option("--from", help="Archived raw_completions.jsonl.")],
+    validation_timeout_s: Annotated[
+        float | None,
+        typer.Option("--validation-timeout-s", help="Stop a validation after this many seconds."),
+    ] = None,
 ) -> None:
     """Rebuild parse, validation, and summary tables from an archive. No LLM call."""
     from ollab.kgen.recompute import recompute_archive
     from ollab.kgen.run import write_suite
 
-    documents, summary = recompute_archive(source)
+    documents, summary = recompute_archive(source, validation_timeout_s=validation_timeout_s)
     destination = write_suite(source.parent, documents, summary)
     typer.echo(f"wrote {destination}")
 

@@ -30,3 +30,4 @@ prompt_version: v3
 max_repair_rounds: 3
 output: results/kgen_main
 validate: true
+validation_timeout_s: 600

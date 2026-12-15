@@ -59,6 +59,7 @@ class KgenConfig(BaseModel):
     output: Path = Path("results/kgen_smoke.json")
     base_url: str | None = None
     check: bool = Field(default=True, alias="validate")
+    validation_timeout_s: float | None = Field(default=None, gt=0)
 
     @field_validator("keep_alive")
     @classmethod
@@ -172,7 +173,7 @@ def execute(
     baseline_elapsed = None
     if config.check:
         started = time.perf_counter()
-        baseline = check_consistency(ontology_path)
+        baseline = check_consistency(ontology_path, timeout_s=config.validation_timeout_s)
         baseline_elapsed = time.perf_counter() - started
         shapes = build_shapes(ontology).graph
     records: list[RunRecord] = []
@@ -212,6 +213,7 @@ def execute(
                                 check=config.check,
                                 require_cache_hit=True,
                                 replicate_index=replicate,
+                                validation_timeout_s=config.validation_timeout_s,
                                 on_completion=_save,
                             )
                         )
@@ -238,6 +240,7 @@ def execute(
                         shapes=shapes,
                         baseline=baseline,
                         check=config.check,
+                        validation_timeout_s=config.validation_timeout_s,
                     )
                     round_record = _round(
                         generated, metrics, consistency, conforms, violations, elapsed, clean

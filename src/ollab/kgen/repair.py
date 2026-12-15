@@ -130,6 +130,7 @@ def assess_generation(
     shapes: Graph | None,
     baseline: ConsistencyReport | None,
     check: bool,
+    validation_timeout_s: float | None = None,
 ) -> tuple[
     GraphMetrics,
     ConsistencyReport | None,
@@ -146,7 +147,9 @@ def assess_generation(
     elapsed = 0.0
     if check and parsed is not None and generation.turtle and shapes is not None:
         started = time.perf_counter()
-        consistency = check_consistency(ontology_path, generation.turtle)
+        consistency = check_consistency(
+            ontology_path, generation.turtle, timeout_s=validation_timeout_s
+        )
         conforms, found = validate_shacl(ontology_path, generation.turtle, shapes)
         elapsed = time.perf_counter() - started
         violations = found
@@ -187,6 +190,7 @@ def run_a2(
     check: bool,
     require_cache_hit: bool,
     replicate_index: int = 0,
+    validation_timeout_s: float | None = None,
     on_completion: Callable[..., None] | None = None,
 ) -> RunRecord:
     """Run A2 for one unit. Round 0 calls the A1 request so the cache can hit.
@@ -237,6 +241,7 @@ def run_a2(
             shapes=shapes,
             baseline=baseline,
             check=check,
+            validation_timeout_s=validation_timeout_s,
         )
         will_repair = (not clean) and index < max_repair_rounds
         feedback = None

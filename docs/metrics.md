@@ -79,6 +79,18 @@ The aggregate is the unweighted mean of the defined 0/1 values.
 
 An inconsistent HermiT run raises `OwlReadyInconsistentOntologyError` and does not return a class list. The stored unsatisfiable-class tuple is empty in that case, and it is not read as "no unsatisfiable classes".
 
+## Validation timeout
+
+`validation_timeout_s` is an optional config field. It was added after the first run of `configs/kgen_main.yaml` stalled for hours inside the validation step of one unit: HermiT had finished, and reading the class list from Owlready2 did not return. It does not change a prompt, a metric definition, a condition, or a seed.
+
+The limit is the same for every unit of a run, in every condition and every round, and it also applies to the baseline run on the ontology alone. It is set once in the config (600 seconds for the main grid) and is never tuned per unit. The limit covers the HermiT run and the read of the class list together. It is a wall-clock limit on one `check_consistency` call. SHACL is not part of it.
+
+When a limit is set, each validation runs in a child process. At the limit the child and every process it started, including the Java process, are killed. The call returns a report with `consistent` null and `error` equal to `validation_timeout`. A `RecursionError` while reading the classes is caught and reported the same way, with `consistent` null and the error text `RecursionError: ...`.
+
+An expired unit is the "HermiT does not finish" case defined above. Its `inconsistent`, `new_unsatisfiable_classes`, and `new_unsatisfiable` are null, so it is left out of the means and of the paired differences for those metrics. Each exclusion is counted in `n_excluded`. The reason is stored on the unit as `consistency.error`. The other metrics of that unit are unaffected. For A2 the round is not clean, so the repair loop continues under its usual rules, and the feedback OWL line is the error text `validation_timeout`.
+
+The time spent on an expired validation is the limit plus the time to start the child process. Wall-clock totals that include expired units are not comparable with a run that has no limit.
+
 ## New unsatisfiable classes
 
 Before any individuals are added, HermiT is run on the ontology alone. That baseline list is the set of classes equivalent to `owl:Nothing`, excluding `owl:Nothing` itself.

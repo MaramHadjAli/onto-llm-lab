@@ -19,7 +19,9 @@ from ollab.kgen.shapes import build_shapes
 from ollab.kgen.validate_owl import check_consistency
 
 
-def recompute_archive(path: Path) -> tuple[tuple[RunOutput, ...], dict[str, object]]:
+def recompute_archive(
+    path: Path, *, validation_timeout_s: float | None = None
+) -> tuple[tuple[RunOutput, ...], dict[str, object]]:
     """Rebuild every ontology document and the summary from ``path``."""
     rows = _read_jsonl(path)
     if not rows:
@@ -36,7 +38,9 @@ def recompute_archive(path: Path) -> tuple[tuple[RunOutput, ...], dict[str, obje
             grouped[ontology] = []
         grouped[ontology].append(row)
     started = time.perf_counter()
-    documents = tuple(_document(ontology, grouped[ontology]) for ontology in order)
+    documents = tuple(
+        _document(ontology, grouped[ontology], validation_timeout_s) for ontology in order
+    )
     wall_clock_s = time.perf_counter() - started
     from ollab.kgen.summarize import summarize
 
@@ -55,11 +59,13 @@ def _read_jsonl(path: Path) -> list[dict[str, object]]:
     return rows
 
 
-def _document(ontology_path: str, rows: list[dict[str, object]]) -> RunOutput:
+def _document(
+    ontology_path: str, rows: list[dict[str, object]], validation_timeout_s: float | None
+) -> RunOutput:
     path = Path(ontology_path)
     ontology = load_ontology(path)
     baseline_started = time.perf_counter()
-    baseline = check_consistency(path)
+    baseline = check_consistency(path, timeout_s=validation_timeout_s)
     baseline_elapsed = time.perf_counter() - baseline_started
     shapes = build_shapes(ontology).graph
     classes: list[str] = []
@@ -95,6 +101,7 @@ def _document(ontology_path: str, rows: list[dict[str, object]]) -> RunOutput:
                             bucket,
                             shapes=shapes,
                             baseline=baseline,
+                            validation_timeout_s=validation_timeout_s,
                         )
                     )
     first = rows[0]
@@ -124,7 +131,15 @@ def _document(ontology_path: str, rows: list[dict[str, object]]) -> RunOutput:
     )
 
 
-def _run_record(ontology, ontology_path: Path, rows: list[dict[str, object]], *, shapes, baseline):
+def _run_record(
+    ontology,
+    ontology_path: Path,
+    rows: list[dict[str, object]],
+    *,
+    shapes,
+    baseline,
+    validation_timeout_s: float | None,
+):
     ordered = sorted(rows, key=lambda row: int(row["round"]))
     if ordered[0]["condition"] != "A2" and len(ordered) != 1:
         raise ValueError(
@@ -158,6 +173,7 @@ def _run_record(ontology, ontology_path: Path, rows: list[dict[str, object]], *,
             shapes=shapes,
             baseline=baseline,
             check=True,
+            validation_timeout_s=validation_timeout_s,
         )
         rounds.append(
             RoundRecord(

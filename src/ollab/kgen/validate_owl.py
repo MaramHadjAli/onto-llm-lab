@@ -17,9 +17,15 @@ again from the corrected stream. rdflib parsing elsewhere does not follow
 from __future__ import annotations
 
 import io
+import json
+import os
 import re
+import signal
+import subprocess
+import sys
+import tempfile
 from collections.abc import Sequence
-from contextlib import contextmanager
+from contextlib import contextmanager, suppress
 from pathlib import Path
 
 from owlready2 import OwlReadyInconsistentOntologyError, World, sync_reasoner_hermit
@@ -30,6 +36,7 @@ from ollab.core.ontology import load_ontology
 
 _NOTHING = "http://www.w3.org/2002/07/owl#Nothing"
 _ERROR_LIMIT = 4000
+VALIDATION_TIMEOUT_ERROR = "validation_timeout"
 # owlready2 joins xml:base and "#Name" by concatenation. A base that already
 # ends in "#" becomes "ns##Name". The attribute value loses that final "#";
 # the file on disk is not edited.
@@ -44,6 +51,8 @@ class ConsistencyReport(BaseModel):
     ``consistent`` is true or false when HermiT finishes. It is null when the
     reasoner process fails. ``error`` is set only in that failure case.
     An inconsistent ontology is a finished run, so ``error`` stays null.
+    A run that exceeds ``validation_timeout_s`` has ``consistent`` null and
+    ``error`` equal to ``"validation_timeout"``.
     """
 
     model_config = ConfigDict(frozen=True)
@@ -94,12 +103,26 @@ def check_consistency(
     individuals_turtle: str | None = None,
     *,
     catalog: Sequence[Path] | None = None,
+    timeout_s: float | None = None,
 ) -> ConsistencyReport:
     """Run HermiT on ``path`` plus optional Turtle individuals.
 
     Individuals are parsed with rdflib and added as RDF/XML in the same world.
     A Turtle syntax error is reported in ``error`` and does not start HermiT.
+
+    With ``timeout_s`` the whole validation (HermiT and the class read) runs in
+    a child process. If it is not done in time, the child and its Java
+    processes are killed and the report has ``consistent`` null and
+    ``error`` ``"validation_timeout"``. Without it, the work runs in-process.
     """
+    if timeout_s is None:
+        return _check_in_process(path, individuals_turtle, catalog)
+    return _check_in_child(path, individuals_turtle, catalog, timeout_s)
+
+
+def _check_in_process(
+    path: Path, individuals_turtle: str | None, catalog: Sequence[Path] | None
+) -> ConsistencyReport:
     source = path.resolve()
     directories = list(catalog) if catalog is not None else [source.parent]
     world = World()
@@ -113,11 +136,67 @@ def check_consistency(
         return ConsistencyReport(consistent=False, unsatisfiable_classes=(), error=None)
     except Exception as exc:
         return _failed(exc)
-    return ConsistencyReport(
-        consistent=True,
-        unsatisfiable_classes=_unsatisfiable_classes(world),
-        error=None,
+    try:
+        unsatisfiable = _unsatisfiable_classes(world)
+    except Exception as exc:  # includes RecursionError from a cyclic class graph
+        return _failed(exc)
+    return ConsistencyReport(consistent=True, unsatisfiable_classes=unsatisfiable, error=None)
+
+
+def _check_in_child(
+    path: Path,
+    individuals_turtle: str | None,
+    catalog: Sequence[Path] | None,
+    timeout_s: float,
+) -> ConsistencyReport:
+    request = json.dumps(
+        {
+            "path": str(path.resolve()),
+            "turtle": individuals_turtle,
+            "catalog": None if catalog is None else [str(item) for item in catalog],
+        }
     )
+    with tempfile.TemporaryDirectory(prefix="ollab-validate-") as directory:
+        result = Path(directory) / "report.json"
+        process = subprocess.Popen(
+            [sys.executable, "-m", "ollab.kgen._validate_worker", str(result)],
+            stdin=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            start_new_session=os.name != "nt",
+        )
+        try:
+            process.communicate(request, timeout=timeout_s)
+        except subprocess.TimeoutExpired:
+            _kill_tree(process)
+            return ConsistencyReport(
+                consistent=None, unsatisfiable_classes=(), error=VALIDATION_TIMEOUT_ERROR
+            )
+        except BaseException:
+            _kill_tree(process)
+            raise
+        if process.returncode == 0 and result.is_file():
+            return ConsistencyReport.model_validate_json(result.read_text(encoding="utf-8"))
+        return ConsistencyReport(
+            consistent=None,
+            unsatisfiable_classes=(),
+            error=f"validation_process_failed: exit code {process.returncode}",
+        )
+
+
+def _kill_tree(process: subprocess.Popen) -> None:
+    """Kill ``process`` and every child it started, then reap it."""
+    if os.name == "nt":
+        subprocess.run(
+            ["taskkill", "/PID", str(process.pid), "/T", "/F"],
+            capture_output=True,
+            check=False,
+        )
+    else:
+        with suppress(ProcessLookupError):
+            os.killpg(process.pid, signal.SIGKILL)
+    process.kill()
+    process.wait()
 
 
 def _load_file(world: World, source: Path, directories: Sequence[Path], seen: set[Path]) -> None:
