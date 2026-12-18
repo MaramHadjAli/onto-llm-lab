@@ -15,6 +15,8 @@ from ollab.core.verbalize import verbalize
 app = typer.Typer(help="Ontology-controlled LLM experiments.", no_args_is_help=True)
 kgen_app = typer.Typer(help="Track A: ontology-guided generation.")
 app.add_typer(kgen_app, name="kgen")
+evolution_app = typer.Typer(help="Phase 3: maintenance after an ontology change.")
+app.add_typer(evolution_app, name="evolution")
 
 
 def main() -> None:
@@ -122,6 +124,39 @@ def kgen_recompute(
     documents, summary = recompute_archive(source, validation_timeout_s=validation_timeout_s)
     destination = write_suite(source.parent, documents, summary)
     typer.echo(f"wrote {destination}")
+
+
+@evolution_app.command("candidates")
+def evolution_candidates(
+    config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],
+    output: Annotated[
+        Path | None, typer.Option("--output", help="Default: <output>/candidates.json.")
+    ] = None,
+) -> None:
+    """Count the change candidates per ontology, stratum, and type. No HermiT, no SHACL."""
+    from ollab.evolution.commands import run_candidates
+
+    typer.echo(f"wrote {run_candidates(config, output)}")
+
+
+@evolution_app.command("lock")
+def evolution_lock(
+    config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],
+    output: Annotated[
+        Path | None, typer.Option("--output", help="Default: <output>/lock.json.")
+    ] = None,
+) -> None:
+    """Rewrite O with no change and compare the 60 stored validations. Exit 1 on a difference."""
+    from ollab.evolution.commands import run_lock_command
+
+    result, destination = run_lock_command(config, output, log=typer.echo)
+    typer.echo(f"wrote {destination}")
+    if not result.passed:
+        typer.echo(
+            "lock failed: the rewritten ontology does not reproduce the stored validation",
+            err=True,
+        )
+        raise typer.Exit(code=1)
 
 
 def _suite_text(documents, summary) -> str:

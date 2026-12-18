@@ -1,0 +1,124 @@
+{
+  "config_sha256": "bf2dfe13dbc27c2b36bb76700ae187dded895459542c66acbf104fd09781eb34",
+  "notes": [
+    "Counts are those of the candidate lists before any draw and before the acceptance filter. No validation result was read.",
+    "A targeted count does not subtract the uniform changes of the same ontology, which are not drawn yet.",
+    "n_nested counts disjoint pairs where one class is an asserted subclass of the other. The acceptance filter will reject them."
+  ],
+  "ontologies": {
+    "pizza": {
+      "candidates": {
+        "targeted": {
+          "disjoint": {
+            "n_candidates": 83,
+            "n_nested": 80,
+            "needed": 2
+          },
+          "functional": {
+            "n_candidates": 2,
+            "needed": 2
+          },
+          "range": {
+            "n_candidates": 68,
+            "needed": 2
+          }
+        },
+        "uniform": {
+          "delete": {
+            "by_kind": {
+              "DisjointWith": 400,
+              "Domain": 6,
+              "Functional": 7,
+              "Range": 7
+            },
+            "n_candidates": 420,
+            "needed": 2
+          },
+          "disjoint": {
+            "n_candidates": 560,
+            "n_nested": 80,
+            "needed": 4
+          },
+          "functional": {
+            "n_candidates": 2,
+            "needed": 4
+          },
+          "range": {
+            "n_candidates": 205,
+            "needed": 4
+          }
+        }
+      },
+      "excluded": [
+        {
+          "reason": "parse_failed",
+          "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun"
+        }
+      ],
+      "n_excluded": 1,
+      "n_present_classes": 35,
+      "n_present_properties": 6,
+      "n_units": 30,
+      "n_units_used": 29,
+      "ontology_sha256": "0de2cd4df0bc09dfd9403df46ae7aa9d26ec31c32cc9a59c514f459c312a751c",
+      "start_sha256": "c69d87f9abc43a22a243af8b9b8a579bc6c48db2a7f20d496da5deb595df00aa"
+    },
+    "wine": {
+      "candidates": {
+        "targeted": {
+          "disjoint": {
+            "n_candidates": 38,
+            "n_nested": 3,
+            "needed": 2
+          },
+          "functional": {
+            "n_candidates": 4,
+            "needed": 2
+          },
+          "range": {
+            "n_candidates": 187,
+            "needed": 2
+          }
+        },
+        "uniform": {
+          "delete": {
+            "by_kind": {
+              "Cardinality": 16,
+              "DisjointWith": 1,
+              "Domain": 6,
+              "Functional": 6,
+              "Range": 8
+            },
+            "n_candidates": 37,
+            "needed": 2
+          },
+          "disjoint": {
+            "n_candidates": 741,
+            "n_nested": 3,
+            "needed": 4
+          },
+          "functional": {
+            "n_candidates": 4,
+            "needed": 4
+          },
+          "range": {
+            "n_candidates": 387,
+            "needed": 4
+          }
+        }
+      },
+      "excluded": [],
+      "n_excluded": 0,
+      "n_present_classes": 39,
+      "n_present_properties": 10,
+      "n_units": 30,
+      "n_units_used": 30,
+      "ontology_sha256": "bb1666593f9d7ba2ec9cb06dd4fcc17751ac8d523dc33ce22bcee6beeda778eb",
+      "start_sha256": "08b560ea06e835ded6cf0271102abab433fd51f6be5ea7757da534ab26f144a9"
+    }
+  },
+  "protocol_sha256": "c5c048cbccc84ba15bc8694822011780fd1fcbf79393e8acd88663a636dd9f22",
+  "short_lists": [
+    "pizza/uniform/functional"
+  ]
+}

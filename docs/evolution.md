@@ -6,6 +6,8 @@ This protocol was written before any Phase 3 code and before any Phase 3 run. It
 
 **Edit of 19 December 2026.** This edit changes the targeted `disjoint` rule, states a limit of the targeted `range` rule, replaces the way a resumed run recovers its cost, and adds a candidate count before any draw. The rest of the text is unchanged, except one sentence of the targeted candidates that said how the strata differ. It is brought in line with the new limit. No Phase 3 code has been written and no Phase 3 run has been made at the time of this edit either.
 
+**Second edit of 19 December 2026.** This edit records decisions taken after reading `candidates.json` (`results/kgen_evolution/candidates.json`) and before any draw. It changes the expected number of changes, stratifies the `delete` control by axiom type, and adds a limit on the `disjoint` lists. The rest of the text is unchanged. The numbers quoted elsewhere in this document for the first design (28, 12, 24, 40, and the replicate index 120) are not rewritten. Under `Changes`, the numbers of `changes.json` prevail over them. No draw has been made and no Phase 3 run has been made at the time of this edit.
+
 ## Question
 
 An ontology changes from `O` to `O'` by one axiom, added or removed. Individuals were already generated against `O`. What should be done with them?
@@ -26,17 +28,19 @@ Changes are produced by one script, with seed 0, before any graph is validated a
 
 There are two strata. They are reported separately and are never pooled.
 
-- **uniform**: 14 changes per ontology, 28 in total.
-- **targeted**: 6 changes per ontology, 12 in total. Only the types `disjoint`, `functional`, and `range`, 2 each.
+- **uniform**: 26 changes expected, 12 for Pizza and 14 for Wine.
+- **targeted**: 8 changes expected, 4 for each ontology. Only the types `disjoint` and `range`, 2 each. The targeted `functional` is empty (see below).
 
-| type | uniform, per ontology | targeted, per ontology | what it is |
+| type | uniform, Pizza / Wine | targeted, per ontology | what it is |
 |---|---|---|---|
-| `disjoint` | 4 | 2 | `DisjointWith` between two named classes |
-| `functional` | 4 | 2 | a maximum cardinality of 1 on an object property, written as `owl:FunctionalProperty` |
-| `range` | 4 | 2 | `rdfs:range` of a named class on an object property |
-| `delete` | 2 | 0 | removal of one existing axiom. This is the control |
+| `disjoint` | 4 / 4 | 2 | `DisjointWith` between two named classes |
+| `functional` | 2 / 4 | 0 | a maximum cardinality of 1 on an object property, written as `owl:FunctionalProperty` |
+| `range` | 4 / 4 | 2 | `rdfs:range` of a named class on an object property |
+| `delete` | 2 / 2 | 0 | removal of one existing axiom, one `DisjointWith` and one of another type. This is the control |
 
-That is 40 changes. Each has a position `k` in `changes.json`, counted from 0: the uniform stratum first (Pizza, then Wine, in drawing order), then the targeted stratum (Pizza, then Wine, in drawing order).
+The first design had 14 uniform and 6 targeted changes per ontology, 40 in total. `candidates.json` gave these counts before any draw: the `functional` list has 2 candidates for Pizza and 4 for Wine, and it is the same list for both strata. The uniform stratum needs 4 and takes every candidate (all 2 for Pizza, all 4 for Wine). The targeted stratum excludes the changes already drawn in the uniform stratum, so its `functional` list is empty by construction. The expected number of changes is 34, 26 uniform and 8 targeted. It is subject to the acceptance filter. The final number is the number of changes in `changes.json`. It is not changed after a run has been seen.
+
+Each change has a position `k` in `changes.json`, counted from 0, over all the changes of the file: the uniform stratum first (Pizza, then Wine, in drawing order), then the targeted stratum (Pizza, then Wine, in drawing order).
 
 The same drawing rule applies to every type and to both strata. Only the candidate list differs.
 
@@ -57,7 +61,9 @@ The same drawing rule applies to every type and to both strata. Only the candida
 
 There is no targeted `delete`.
 
-**Draw.** One generator `numpy.random.default_rng(0)` per ontology and per stratum. The types are processed in the order `disjoint`, `functional`, `range`, `delete`. For each type the generator draws one permutation of the candidate list. The list is scanned in that order and the first acceptable candidates are kept: 4 per type (2 for `delete`) in the uniform stratum, 2 per type in the targeted stratum.
+**Draw.** One generator `numpy.random.default_rng(0)` per ontology and per stratum. The types are processed in the order `disjoint`, `functional`, `range`, `delete`. For each type the generator draws one permutation of the candidate list. The list is scanned in that order and the first acceptable candidates are kept, up to 4 per type in the uniform stratum and 2 per type in the targeted stratum. The `delete` control is drawn as described below. A type with fewer candidates than it needs keeps fewer changes.
+
+**Delete control.** The control is stratified by axiom type, because 400 of the 420 Pizza candidates are `DisjointWith`. The `delete` candidates are split into two sublists, each sorted by axiom id: `DisjointWith`, and the other kinds (`Domain`, `Range`, `Functional`, `Cardinality`). Each ontology gets one change from each sublist, drawn uniformly in its sublist, with the same generator and in the same sweep order: after the `range` step, the generator draws one permutation of the `DisjointWith` sublist and then one permutation of the other sublist. Each is scanned, and the first accepted candidate is kept. If a sublist is empty, or if none of its candidates is accepted, the control has one change for that ontology, and this is noted in the dated edit that records the final counts.
 
 **Acceptance.** `O'` is built and HermiT is run on it alone, with the validation timeout. A candidate is accepted when that run finishes consistent and `O'` has no unsatisfiable class that `O` does not have. Any other candidate is rejected and logged with its reason. This filter reads the ontologies only. It never reads a graph or a graph's result. If fewer candidates than needed are accepted, the type keeps fewer changes. It is not filled from another type or from another stratum.
 
@@ -201,6 +207,8 @@ Per-change values come from one generation per unit and treatment. The effect of
 
 For `range`, the targeted rule overlaps the uniform list: a property that is used is enough to produce violations, since the range shape asks every object of the property to carry the explicit type. The targeted stratum brings little that is new for this type.
 
+For `disjoint`, the targeted list of Pizza has 83 candidates, and 80 of them are a class and its superclass carried by the same individual. The acceptance filter will reject them, because the subclass becomes unsatisfiable. Only 3 candidates are not nested, for 2 changes, and the uniform draw may take one of them. The type may then keep fewer than 2 changes. The uniform `disjoint` is expected to invalidate a unit rarely: a pair is drawn uniformly among many, and an individual breaks a disjointness only when it carries both types explicitly.
+
 ## Decisions
 
 Decisions of 18 December 2026. Each point says what was open in the first text, and what is decided. All of them precede any code and any run.
@@ -224,5 +232,10 @@ Decisions of 18 December 2026. Each point says what was open in the first text, 
 16. **Targeted `range` (19 December 2026).** Open: whether the targeted rule gives a different list. Decided: it largely overlaps the uniform list, and this is stated in Limits. The rule is kept.
 17. **Cost of a resumed call (19 December 2026).** Open: where the cost of a replayed call is read. Decided: tokens from the cache entry, seconds from the first archived line of the change, one append-only archive per change.
 18. **Candidate count (19 December 2026).** Open: how many candidates each list has. Decided: a count step before any draw, written to `candidates.json`, and the kept counts are written in a dated edit before the first S0.
+
+19. **Functional lists (19 December 2026).** Open: how many candidates the `functional` lists have. Decided: 2 for Pizza and 4 for Wine, the same list for both strata. The uniform stratum takes them all and the targeted `functional` is empty by construction. The expected number of changes is 34, 26 uniform and 8 targeted, subject to the acceptance filter. The final number is that of `changes.json`.
+20. **Stratified control (19 December 2026).** Open: whether a uniform draw of the `delete` control would test anything, since 400 of the 420 Pizza candidates are `DisjointWith`. Decided: one `DisjointWith` change and one change of another type per ontology, drawn uniformly in their sublist, with the same generator and the same sweep order. If a sublist is empty or has no accepted candidate, the control has one change for that ontology, and this is noted.
+21. **Disjoint lists (19 December 2026).** Open: whether the nested pairs should be removed from the targeted `disjoint` list. Decided: not removed. The rule is unchanged, the acceptance filter rejects them, and the limit is stated under Limits.
+22. **Counts (19 December 2026).** Open: which numbers of changes the document fixes. Decided: the table under `Changes` gives the expected numbers, and `changes.json` gives the final ones. The replicate indexes of Decision 12 are computed with the positions in `changes.json`.
 
 No point is left open. A point found open during the code is written in a dated edit of this file before the run that depends on it.
