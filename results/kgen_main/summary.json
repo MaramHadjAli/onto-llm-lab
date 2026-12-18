@@ -1,0 +1,2479 @@
+{
+  "ci_note": "Intervals are percentile bootstraps over target classes at replicate_index 0. Other replicates are not extra classes.",
+  "extrapolation": {
+    "formula": "For G units on the same protocol, model, prompt version, and temperature: G times each per_unit rate. Add baseline elapsed seconds for each ontology in that grid. The repair rate and the class mix are those of this run. usd is null because no token price was supplied.",
+    "phase_2b_units": null,
+    "usd": null
+  },
+  "method": {
+    "confidence": 0.95,
+    "n_resamples": 9999,
+    "seed": 0,
+    "statistic": "mean",
+    "unit": "target class IRI"
+  },
+  "n_units": 60,
+  "paired": {
+    "A1-A0": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": -0.2298019415666474,
+        "high": -0.10381873955403369,
+        "low": -0.36295164912811967,
+        "method": "percentile",
+        "n": 37,
+        "n_excluded": 23,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 0.5471698113207547,
+        "high": 0.8113207547169812,
+        "low": 0.3018867924528302,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.06902291435963699,
+        "high": 0.1007310032555727,
+        "low": 0.04090337165976688,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": 0.2862745098039216,
+        "high": 0.3882352941176471,
+        "low": 0.1843137254901961,
+        "method": "percentile",
+        "n": 51,
+        "n_excluded": 9,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": -0.16981132075471697,
+        "high": -0.05660377358490566,
+        "low": -0.3018867924528302,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 31,
+        "n_excluded": 29,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": 0.1,
+        "high": 0.18333333333333332,
+        "low": 0.03333333333333333,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": -4.547169811320755,
+        "high": -2.981132075471698,
+        "low": -6.113207547169812,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": -0.4980392156862746,
+        "high": -0.17647058823529407,
+        "low": -0.8352941176470589,
+        "method": "percentile",
+        "n": 51,
+        "n_excluded": 9,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": -0.02776033828911766,
+        "high": 0.022975136096547086,
+        "low": -0.08095289423459243,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    },
+    "A2-A0": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": -0.21794458809164688,
+        "high": -0.08859286492374728,
+        "low": -0.35060474175425155,
+        "method": "percentile",
+        "n": 36,
+        "n_excluded": 24,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 0.6346153846153846,
+        "high": 0.9230769230769231,
+        "low": 0.36538461538461536,
+        "method": "percentile",
+        "n": 52,
+        "n_excluded": 8,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.0838003696724139,
+        "high": 0.12364822630994995,
+        "low": 0.04984318188845814,
+        "method": "percentile",
+        "n": 52,
+        "n_excluded": 8,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": 0.268,
+        "high": 0.37200000000000005,
+        "low": 0.168,
+        "method": "percentile",
+        "n": 50,
+        "n_excluded": 10,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": -0.2,
+        "high": -0.06,
+        "low": -0.34,
+        "method": "percentile",
+        "n": 50,
+        "n_excluded": 10,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 2.9,
+        "high": 3.0,
+        "low": 2.75,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 28,
+        "n_excluded": 32,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": 0.08333333333333333,
+        "high": 0.16666666666666666,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": -5.076923076923077,
+        "high": -3.4423076923076925,
+        "low": -6.730769230769231,
+        "method": "percentile",
+        "n": 52,
+        "n_excluded": 8,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": -0.5559999999999999,
+        "high": -0.196,
+        "low": -0.934,
+        "method": "percentile",
+        "n": 50,
+        "n_excluded": 10,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 218.55,
+        "high": 318.9866666666666,
+        "low": 130.8791666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 34.33300491666984,
+        "high": 50.17147437375567,
+        "low": 20.523532812250586,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 1447.8,
+        "high": 2008.8499999999997,
+        "low": 931.4991666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": -0.007599597268100126,
+        "high": 0.04663977143686204,
+        "low": -0.06446000819190861,
+        "method": "percentile",
+        "n": 52,
+        "n_excluded": 8,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    },
+    "A2-A1": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": 0.01826375544349725,
+        "high": 0.07965439972143036,
+        "low": -0.047488388638835456,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 0.06896551724137931,
+        "high": 0.20689655172413793,
+        "low": -0.034482758620689655,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.012058702791461411,
+        "high": 0.0332512315270936,
+        "low": -0.0017472290640393974,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": -0.01724137931034483,
+        "high": 0.034482758620689655,
+        "low": -0.07241379310344828,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": -0.017857142857142856,
+        "high": 0.0,
+        "low": -0.05357142857142857,
+        "method": "percentile",
+        "n": 56,
+        "n_excluded": 4,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 2.9,
+        "high": 3.0,
+        "low": 2.75,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 42,
+        "n_excluded": 18,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": -0.016666666666666666,
+        "high": 0.0,
+        "low": -0.05,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": -0.3793103448275862,
+        "high": 0.2413793103448276,
+        "low": -1.1379310344827587,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": -0.04137931034482759,
+        "high": 0.05689655172413793,
+        "low": -0.1586206896551724,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 218.55,
+        "high": 318.9866666666666,
+        "low": 130.8791666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 34.33300491666984,
+        "high": 50.17147437375567,
+        "low": 20.523532812250586,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 1447.8,
+        "high": 2008.8499999999997,
+        "low": 931.4991666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": 0.027837593273164957,
+        "high": 0.05527517354763271,
+        "low": 0.0052618135376756095,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    }
+  },
+  "per_ontology": {
+    "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\pizza.owl": {
+      "A0": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.9582125603864734,
+          "high": 1.0,
+          "low": 0.8956521739130434,
+          "method": "percentile",
+          "n": 23,
+          "n_excluded": 7,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 2.1923076923076925,
+          "high": 2.4615384615384617,
+          "low": 1.9230769230769231,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.16519509672921107,
+          "high": 0.21007063956609168,
+          "low": 0.12395322918036598,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.09230769230769233,
+          "high": 0.21538461538461537,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.5769230769230769,
+          "high": 0.7692307692307693,
+          "low": 0.38461538461538464,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 11,
+          "n_excluded": 19,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 0.8666666666666667,
+          "high": 0.9666666666666667,
+          "low": 0.7333333333333333,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 7.461538461538462,
+          "high": 9.384615384615385,
+          "low": 5.615384615384615,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 0.8999999999999999,
+          "high": 1.123076923076923,
+          "low": 0.6692307692307692,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.018128610519914868,
+          "high": 0.04237610215871086,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      },
+      "A1": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.9401234567901234,
+          "high": 0.9938271604938272,
+          "low": 0.854320987654321,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 2.689655172413793,
+          "high": 3.2758620689655173,
+          "low": 2.2413793103448274,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.17961927305023784,
+          "high": 0.22715353465678673,
+          "low": 0.1381494373937953,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.3724137931034483,
+          "high": 0.510344827586207,
+          "low": 0.22758620689655173,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.3793103448275862,
+          "high": 0.5517241379310345,
+          "low": 0.20689655172413793,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 18,
+          "n_excluded": 12,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 0.9666666666666667,
+          "high": 1.0,
+          "low": 0.9,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 5.448275862068965,
+          "high": 7.068965517241379,
+          "low": 3.9310344827586206,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 0.5689655172413793,
+          "high": 0.789655172413793,
+          "low": 0.3586206896551724,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.01454930429522081,
+          "high": 0.029491833030852996,
+          "low": 0.0022988505747126436,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      },
+      "A2": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.8769230769230769,
+          "high": 0.9743589743589745,
+          "low": 0.7532051282051283,
+          "method": "percentile",
+          "n": 26,
+          "n_excluded": 4,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 2.689655172413793,
+          "high": 3.2758620689655173,
+          "low": 2.2413793103448274,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.18218495449522962,
+          "high": 0.23089058431509477,
+          "low": 0.13996270160685403,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.35862068965517246,
+          "high": 0.4965517241379312,
+          "low": 0.22068965517241376,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.3448275862068966,
+          "high": 0.5172413793103449,
+          "low": 0.1724137931034483,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 2.9,
+          "high": 3.0,
+          "low": 2.7,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 19,
+          "n_excluded": 11,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 0.9666666666666667,
+          "high": 1.0,
+          "low": 0.9,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 4.689655172413793,
+          "high": 6.103448275862069,
+          "low": 3.3448275862068964,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 0.5379310344827586,
+          "high": 0.7586206896551724,
+          "low": 0.3275862068965517,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.02794452975941179,
+          "high": 0.07236958443854952,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      }
+    },
+    "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\wine.owl": {
+      "A0": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.7470622034635876,
+          "high": 0.8520255628646631,
+          "low": 0.6416219353503091,
+          "method": "percentile",
+          "n": 17,
+          "n_excluded": 13,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 2.6666666666666665,
+          "high": 3.259259259259259,
+          "low": 2.111111111111111,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.3627788877788877,
+          "high": 0.433277966889078,
+          "low": 0.2937994618550175,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 25,
+          "n_excluded": 5,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.18518518518518517,
+          "high": 0.3333333333333333,
+          "low": 0.037037037037037035,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 22,
+          "n_excluded": 8,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 0.9,
+          "high": 1.0,
+          "low": 0.8,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 14.851851851851851,
+          "high": 16.51851851851852,
+          "low": 13.185185185185185,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 2.7760000000000002,
+          "high": 3.2960000000000003,
+          "low": 2.3116000000000017,
+          "method": "percentile",
+          "n": 25,
+          "n_excluded": 5,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.13652366527839524,
+          "high": 0.21201583284658618,
+          "low": 0.06737972009643836,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      },
+      "A1": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.22304863890648202,
+          "high": 0.32618845837350735,
+          "low": 0.12649948127399108,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 3.6,
+          "high": 4.2,
+          "low": 3.033333333333333,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.4792883042883042,
+          "high": 0.5377653457653457,
+          "low": 0.4202616642616642,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.24666666666666667,
+          "high": 0.38000000000000006,
+          "low": 0.12666666666666665,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.1,
+          "high": 0.23333333333333334,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 1.0,
+          "high": 1.0,
+          "low": 1.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 7.733333333333333,
+          "high": 9.8,
+          "low": 5.833333333333333,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 2.2,
+          "high": 2.5269999999999953,
+          "low": 1.8666666666666667,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.08103072496054951,
+          "high": 0.13885831244778613,
+          "low": 0.03171075837742505,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      },
+      "A2": {
+        "class_as_individual_rate": {
+          "confidence": 0.95,
+          "estimate": 0.3175416897153223,
+          "high": 0.43009854807120007,
+          "low": 0.2091722295043373,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_count": {
+          "confidence": 0.95,
+          "estimate": 3.8275862068965516,
+          "high": 4.379310344827586,
+          "low": 3.310344827586207,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "coverage_rate": {
+          "confidence": 0.95,
+          "estimate": 0.5104706596085906,
+          "high": 0.5674097597804495,
+          "low": 0.4508536052070535,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "duplicate_rate": {
+          "confidence": 0.95,
+          "estimate": 0.23448275862068965,
+          "high": 0.3655172413793104,
+          "low": 0.11724137931034484,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "inconsistent": {
+          "confidence": 0.95,
+          "estimate": 0.1111111111111111,
+          "high": 0.2222222222222222,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 27,
+          "n_excluded": 3,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "n_repair_rounds": {
+          "confidence": 0.95,
+          "estimate": 2.9,
+          "high": 3.0,
+          "low": 2.7,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "new_unsatisfiable": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 24,
+          "n_excluded": 6,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "parse_ok": {
+          "confidence": 0.95,
+          "estimate": 0.9666666666666667,
+          "high": 1.0,
+          "low": 0.9,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_other_focus_count": {
+          "confidence": 0.95,
+          "estimate": 7.517241379310345,
+          "high": 9.482758620689655,
+          "low": 5.655172413793103,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "shacl_violations_per_individual": {
+          "confidence": 0.95,
+          "estimate": 2.1551724137931036,
+          "high": 2.572413793103448,
+          "low": 1.7722413793103453,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "truncated": {
+          "confidence": 0.95,
+          "estimate": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_eval_count": {
+          "confidence": 0.95,
+          "estimate": 437.1,
+          "high": 592.5333333333333,
+          "low": 295.02500000000003,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_llm_elapsed_s": {
+          "confidence": 0.95,
+          "estimate": 68.66600983333969,
+          "high": 92.87872699116889,
+          "low": 46.432063745341246,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "uncached_prompt_eval_count": {
+          "confidence": 0.95,
+          "estimate": 2895.6,
+          "high": 3691.643333333332,
+          "low": 2114.846666666667,
+          "method": "percentile",
+          "n": 30,
+          "n_excluded": 0,
+          "n_resamples": 9999,
+          "seed": 0
+        },
+        "undefined_term_rate": {
+          "confidence": 0.95,
+          "estimate": 0.12610484897236257,
+          "high": 0.18747379913895335,
+          "low": 0.07088294444011325,
+          "method": "percentile",
+          "n": 29,
+          "n_excluded": 1,
+          "n_resamples": 9999,
+          "seed": 0
+        }
+      }
+    }
+  },
+  "per_unit": {
+    "uncached_calls": 0.6833333333333333,
+    "uncached_completion_tokens": 218.55,
+    "uncached_llm_elapsed_s": 34.33300491666984,
+    "uncached_prompt_tokens": 1447.8,
+    "validate_elapsed_s": 120.00306607167295
+  },
+  "pooled": {
+    "A0": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": 0.8684736586942471,
+        "high": 0.928220695970696,
+        "low": 0.8024983974358973,
+        "method": "percentile",
+        "n": 40,
+        "n_excluded": 20,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 2.4339622641509435,
+        "high": 2.792452830188679,
+        "low": 2.1132075471698113,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.2658509902828199,
+        "high": 0.31609862132551286,
+        "low": 0.218027831356321,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": 0.04705882352941177,
+        "high": 0.10980392156862745,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 51,
+        "n_excluded": 9,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": 0.37735849056603776,
+        "high": 0.5094339622641509,
+        "low": 0.24528301886792453,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 33,
+        "n_excluded": 27,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": 0.8833333333333333,
+        "high": 0.95,
+        "low": 0.8,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": 11.226415094339623,
+        "high": 12.830188679245284,
+        "low": 9.584905660377359,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": 1.8196078431372549,
+        "high": 2.211960784313723,
+        "low": 1.470392156862746,
+        "method": "percentile",
+        "n": 51,
+        "n_excluded": 9,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": 0.07844307237800865,
+        "high": 0.12433393478421122,
+        "low": 0.03937088703752747,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    },
+    "A1": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": 0.5815860478483027,
+        "high": 0.6929927854688884,
+        "low": 0.46514090484678716,
+        "method": "percentile",
+        "n": 54,
+        "n_excluded": 6,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 3.152542372881356,
+        "high": 3.5762711864406778,
+        "low": 2.76271186440678,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.3319933567306106,
+        "high": 0.38545559148099173,
+        "low": 0.27968245256768715,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": 0.3084745762711864,
+        "high": 0.4067796610169492,
+        "low": 0.2135593220338983,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": 0.23728813559322035,
+        "high": 0.3559322033898305,
+        "low": 0.13559322033898305,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 45,
+        "n_excluded": 15,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": 0.9833333333333333,
+        "high": 1.0,
+        "low": 0.95,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": 6.610169491525424,
+        "high": 7.9491525423728815,
+        "low": 5.338983050847458,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": 1.3983050847457628,
+        "high": 1.694915254237288,
+        "low": 1.111864406779661,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": 0.04835341649793032,
+        "high": 0.07957146633060994,
+        "low": 0.021320777225549755,
+        "method": "percentile",
+        "n": 59,
+        "n_excluded": 1,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    },
+    "A2": {
+      "class_as_individual_rate": {
+        "confidence": 0.95,
+        "estimate": 0.5919552004210134,
+        "high": 0.6990257089754395,
+        "low": 0.4816427376255675,
+        "method": "percentile",
+        "n": 53,
+        "n_excluded": 7,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_count": {
+        "confidence": 0.95,
+        "estimate": 3.2586206896551726,
+        "high": 3.6724137931034484,
+        "low": 2.8793103448275863,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "coverage_rate": {
+        "confidence": 0.95,
+        "estimate": 0.3463278070519101,
+        "high": 0.4032374739197706,
+        "low": 0.29144271722673787,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "duplicate_rate": {
+        "confidence": 0.95,
+        "estimate": 0.29655172413793107,
+        "high": 0.39310344827586213,
+        "low": 0.2067241379310352,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "inconsistent": {
+        "confidence": 0.95,
+        "estimate": 0.23214285714285715,
+        "high": 0.3392857142857143,
+        "low": 0.125,
+        "method": "percentile",
+        "n": 56,
+        "n_excluded": 4,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "n_repair_rounds": {
+        "confidence": 0.95,
+        "estimate": 2.9,
+        "high": 3.0,
+        "low": 2.75,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "new_unsatisfiable": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 43,
+        "n_excluded": 17,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "parse_ok": {
+        "confidence": 0.95,
+        "estimate": 0.9666666666666667,
+        "high": 1.0,
+        "low": 0.9166666666666666,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_other_focus_count": {
+        "confidence": 0.95,
+        "estimate": 6.103448275862069,
+        "high": 7.344827586206897,
+        "low": 4.896551724137931,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "shacl_violations_per_individual": {
+        "confidence": 0.95,
+        "estimate": 1.3465517241379312,
+        "high": 1.6586206896551725,
+        "low": 1.0482758620689656,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "truncated": {
+        "confidence": 0.95,
+        "estimate": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_eval_count": {
+        "confidence": 0.95,
+        "estimate": 218.55,
+        "high": 318.9866666666666,
+        "low": 130.8791666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_llm_elapsed_s": {
+        "confidence": 0.95,
+        "estimate": 34.33300491666984,
+        "high": 50.17147437375567,
+        "low": 20.523532812250586,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "uncached_prompt_eval_count": {
+        "confidence": 0.95,
+        "estimate": 1447.8,
+        "high": 2008.8499999999997,
+        "low": 931.4991666666667,
+        "method": "percentile",
+        "n": 60,
+        "n_excluded": 0,
+        "n_resamples": 9999,
+        "seed": 0
+      },
+      "undefined_term_rate": {
+        "confidence": 0.95,
+        "estimate": 0.07702468936588719,
+        "high": 0.11474455268466155,
+        "low": 0.042123342729059605,
+        "method": "percentile",
+        "n": 58,
+        "n_excluded": 2,
+        "n_resamples": 9999,
+        "seed": 0
+      }
+    }
+  },
+  "protocol": {
+    "concurrent_activity": "none; Docker and virtual machines closed, no other Ollama use",
+    "keep_alive": -1,
+    "max_tokens": 1500,
+    "model": "qwen2.5:7b",
+    "n_individuals": 5,
+    "num_ctx": 16384,
+    "ontologies": [
+      "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\pizza.owl",
+      "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\wine.owl"
+    ],
+    "prompt_version": "v3",
+    "provider": "ollama",
+    "replicates": [
+      0
+    ],
+    "seeds": [
+      0
+    ],
+    "target_classes": {
+      "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\pizza.owl": [
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Food",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruitTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PepperTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SauceTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizza",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizzaEquivalent2",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianTopping"
+      ],
+      "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\wine.owl": [
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#AlsatianWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Anjou",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Beaujolais",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Chardonnay",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CotesDOr",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#DryRiesling",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#EarlyHarvest",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#ItalianWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Margaux",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Medoc",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Meritage",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Pauillac",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#PinotBlanc",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBordeaux",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBurgundy",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Riesling",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RoseWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SweetRiesling",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#TableWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Tours",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBordeaux",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBurgundy",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteTableWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteWine",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineDescriptor",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineTaste",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Zinfandel"
+      ]
+    },
+    "temperature": 0.0,
+    "warmup": true
+  },
+  "repair_example": {
+    "n_repair_rounds": 3,
+    "ontology": "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\pizza.owl",
+    "rounds": [
+      {
+        "cached": true,
+        "clean": false,
+        "consistency": {
+          "consistent": true,
+          "error": null,
+          "reasoner": "HermiT",
+          "unsatisfiable_classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+          ]
+        },
+        "done_reason": "stop",
+        "eval_count": 281,
+        "feedback": "The previous answer was rejected. Return the full corrected Turtle triples only. Do not write @prefix lines and do not use a markdown fence: the prefixes above are already declared.\n\nParse error:\nnone\n\nOWL:\nnone\n\nSHACL:\n- Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.\n- More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n\nUndefined terms:\nnone\n\nPrevious output:\nind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nCorrected Turtle:\n",
+        "llm_elapsed_s": 0.0004227999597787857,
+        "metrics": {
+          "class_as_individual_rate": 0.75,
+          "coverage_count": 3,
+          "coverage_rate": 0.0967741935483871,
+          "duplicate_rate": 0.8,
+          "inconsistent": false,
+          "n_class_as_individual": 15,
+          "n_distinct_descriptions": 1,
+          "n_individuals": 5,
+          "n_object_triples": 20,
+          "n_relevant": 31,
+          "n_shacl_violations_generated": 0,
+          "n_shacl_violations_other": 6,
+          "n_undefined_terms": 0,
+          "n_vocabulary": 8,
+          "new_unsatisfiable": false,
+          "new_unsatisfiable_classes": [],
+          "parse_ok": true,
+          "shacl_violations_per_individual": 0.0,
+          "truncated": false,
+          "undefined_term_rate": 0.0
+        },
+        "parse_error": null,
+        "parse_ok": true,
+        "prompt_eval_count": 2036,
+        "raw_text": "ind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .",
+        "round_index": 0,
+        "shacl_violations": [
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          }
+        ],
+        "truncated": false,
+        "validate_elapsed_s": 1.9625439000083134
+      },
+      {
+        "cached": true,
+        "clean": false,
+        "consistency": {
+          "consistent": true,
+          "error": null,
+          "reasoner": "HermiT",
+          "unsatisfiable_classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+          ]
+        },
+        "done_reason": "stop",
+        "eval_count": 281,
+        "feedback": "The previous answer was rejected. Return the full corrected Turtle triples only. Do not write @prefix lines and do not use a markdown fence: the prefixes above are already declared.\n\nParse error:\nnone\n\nOWL:\nnone\n\nSHACL:\n- Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.\n- More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n\nUndefined terms:\nnone\n\nPrevious output:\nind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nCorrected Turtle:\n",
+        "llm_elapsed_s": 0.003490000031888485,
+        "metrics": {
+          "class_as_individual_rate": 0.75,
+          "coverage_count": 3,
+          "coverage_rate": 0.0967741935483871,
+          "duplicate_rate": 0.8,
+          "inconsistent": false,
+          "n_class_as_individual": 15,
+          "n_distinct_descriptions": 1,
+          "n_individuals": 5,
+          "n_object_triples": 20,
+          "n_relevant": 31,
+          "n_shacl_violations_generated": 0,
+          "n_shacl_violations_other": 6,
+          "n_undefined_terms": 0,
+          "n_vocabulary": 8,
+          "new_unsatisfiable": false,
+          "new_unsatisfiable_classes": [],
+          "parse_ok": true,
+          "shacl_violations_per_individual": 0.0,
+          "truncated": false,
+          "undefined_term_rate": 0.0
+        },
+        "parse_error": null,
+        "parse_ok": true,
+        "prompt_eval_count": 2569,
+        "raw_text": "ind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .",
+        "round_index": 1,
+        "shacl_violations": [
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          }
+        ],
+        "truncated": false,
+        "validate_elapsed_s": 2.0051501000416465
+      },
+      {
+        "cached": true,
+        "clean": false,
+        "consistency": {
+          "consistent": true,
+          "error": null,
+          "reasoner": "HermiT",
+          "unsatisfiable_classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+          ]
+        },
+        "done_reason": "stop",
+        "eval_count": 281,
+        "feedback": "The previous answer was rejected. Return the full corrected Turtle triples only. Do not write @prefix lines and do not use a markdown fence: the prefixes above are already declared.\n\nParse error:\nnone\n\nOWL:\nnone\n\nSHACL:\n- Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.\n- More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n- More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]\n\nUndefined terms:\nnone\n\nPrevious output:\nind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nCorrected Turtle:\n",
+        "llm_elapsed_s": 0.0003910000086762011,
+        "metrics": {
+          "class_as_individual_rate": 0.75,
+          "coverage_count": 3,
+          "coverage_rate": 0.0967741935483871,
+          "duplicate_rate": 0.8,
+          "inconsistent": false,
+          "n_class_as_individual": 15,
+          "n_distinct_descriptions": 1,
+          "n_individuals": 5,
+          "n_object_triples": 20,
+          "n_relevant": 31,
+          "n_shacl_violations_generated": 0,
+          "n_shacl_violations_other": 6,
+          "n_undefined_terms": 0,
+          "n_vocabulary": 8,
+          "new_unsatisfiable": false,
+          "new_unsatisfiable_classes": [],
+          "parse_ok": true,
+          "shacl_violations_per_individual": 0.0,
+          "truncated": false,
+          "undefined_term_rate": 0.0
+        },
+        "parse_error": null,
+        "parse_ok": true,
+        "prompt_eval_count": 2569,
+        "raw_text": "ind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .",
+        "round_index": 2,
+        "shacl_violations": [
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          }
+        ],
+        "truncated": false,
+        "validate_elapsed_s": 2.120455700031016
+      },
+      {
+        "cached": true,
+        "clean": false,
+        "consistency": {
+          "consistent": true,
+          "error": null,
+          "reasoner": "HermiT",
+          "unsatisfiable_classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+          ]
+        },
+        "done_reason": "stop",
+        "eval_count": 281,
+        "feedback": null,
+        "llm_elapsed_s": 0.0005237000295892358,
+        "metrics": {
+          "class_as_individual_rate": 0.75,
+          "coverage_count": 3,
+          "coverage_rate": 0.0967741935483871,
+          "duplicate_rate": 0.8,
+          "inconsistent": false,
+          "n_class_as_individual": 15,
+          "n_distinct_descriptions": 1,
+          "n_individuals": 5,
+          "n_object_triples": 20,
+          "n_relevant": 31,
+          "n_shacl_violations_generated": 0,
+          "n_shacl_violations_other": 6,
+          "n_undefined_terms": 0,
+          "n_vocabulary": 8,
+          "new_unsatisfiable": false,
+          "new_unsatisfiable_classes": [],
+          "parse_ok": true,
+          "shacl_violations_per_individual": 0.0,
+          "truncated": false,
+          "undefined_term_rate": 0.0
+        },
+        "parse_error": null,
+        "parse_ok": true,
+        "prompt_eval_count": 2569,
+        "raw_text": "ind:American1 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American2 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American3 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American4 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .\n\nind:American5 a :American ;\n    :hasTopping :PeperoniSausageTopping ;\n    :hasTopping :MozzarellaTopping ;\n    :hasTopping :TomatoTopping ;\n    :hasCountryOfOrigin :America .",
+        "round_index": 3,
+        "shacl_violations": [
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "shape": "N399c54d87d5045c498007208b37c2cb8"
+          },
+          {
+            "individual": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "message": "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "shape": "http://ollab.local/shapes/ca3e71e687bb7e6a"
+          }
+        ],
+        "truncated": false,
+        "validate_elapsed_s": 2.0788333999807946
+      }
+    ],
+    "seed": 0,
+    "stopped": "max_rounds",
+    "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American"
+  },
+  "totals": {
+    "a2_round0_cached": 60,
+    "a2_round0_calls": 60,
+    "baselines": [
+      {
+        "consistent": true,
+        "elapsed_s": 1.449746900005266,
+        "error": null,
+        "ontology": "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\pizza.owl",
+        "unsatisfiable_classes": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+        ]
+      },
+      {
+        "consistent": true,
+        "elapsed_s": 16.78506180003751,
+        "error": null,
+        "ontology": "C:\\Users\\maram\\Desktop\\onto-llm-lab\\data\\ontologies\\wine.owl",
+        "unsatisfiable_classes": []
+      }
+    ],
+    "cached_calls": 313,
+    "truncated_completions": 0,
+    "uncached_calls": 41,
+    "uncached_calls_missing_completion_tokens": 0,
+    "uncached_calls_missing_prompt_tokens": 0,
+    "uncached_eval_count": 13113,
+    "uncached_llm_elapsed_s": 2059.9802950001904,
+    "uncached_prompt_eval_count": 86868,
+    "validate_elapsed_s": 7200.183964300377
+  },
+  "wall_clock_s": 9340.30252279999
+}
