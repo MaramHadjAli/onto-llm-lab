@@ -26,3 +26,4 @@ prompt_version: v3
 max_repair_rounds: 3
 output: results/kgen_llama_a0a1
 validate: true
+concurrent_activity: "none; Docker and virtual machines closed, no other Ollama use"
