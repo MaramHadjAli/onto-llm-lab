@@ -1,0 +1,17 @@
+# Phase 3 (docs/evolution.md). Step 1 reads results/kgen_main and writes under
+# results/kgen_evolution. No model is called.
+# validation_timeout_s is required. A config without it is rejected.
+ontologies:
+  - data/ontologies/pizza.owl
+  - data/ontologies/wine.owl
+start: results/kgen_main
+output: results/kgen_evolution
+model: qwen2.5:7b
+prompt_version: v3
+temperature: 0
+max_tokens: 1500
+num_ctx: 16384
+n_individuals: 5
+validation_timeout_s: 600
+# Written before the first run that generates or times anything, as in the other configs.
+concurrent_activity: null
