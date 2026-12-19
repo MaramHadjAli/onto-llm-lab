@@ -152,6 +152,32 @@ def evolution_changes(
     typer.echo(f"wrote {run_changes(config, output, log=typer.echo)}")
 
 
+@evolution_app.command("s0s1")
+def evolution_s0s1(
+    config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],
+    output: Annotated[
+        Path | None, typer.Option("--output", help="Default: the config's output folder.")
+    ] = None,
+    changes: Annotated[
+        Path | None, typer.Option("--changes", help="Default: <output>/changes.json.")
+    ] = None,
+    only: Annotated[
+        list[str] | None,
+        typer.Option("--only", help="Run only this change id. Repeat for several."),
+    ] = None,
+) -> None:
+    """S0 (full revalidation under O') and S1 (signature detection), one file per change.
+
+    Resumable: a finished change is skipped and an interrupted one keeps its archived units.
+    No model is called, and no S2, S2c, or S3 is run.
+    """
+    from ollab.evolution.commands import run_s0s1_command
+
+    done = run_s0s1_command(config, output, changes, tuple(only or ()), log=typer.echo)
+    for change_id, status, path in done:
+        typer.echo(f"{status}: {change_id} -> {path}")
+
+
 @evolution_app.command("lock")
 def evolution_lock(
     config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],

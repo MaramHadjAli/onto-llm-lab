@@ -257,3 +257,26 @@ def run_changes(
         encoding="utf-8",
     )
     return destination
+
+
+def run_s0s1_command(
+    config_path: Path,
+    output: Path | None = None,
+    changes: Path | None = None,
+    only: tuple[str, ...] = (),
+    cwd: Path | None = None,
+    log: Callable[[str], None] | None = None,
+) -> list[tuple[str, str, Path]]:
+    """S0 and S1 for each change of ``changes.json`` (default: ``<config.output>/changes.json``)."""
+    from ollab.evolution.s0s1 import run_s0s1
+
+    config = load_config(config_path)
+    return run_s0s1(
+        config,
+        config_path=config_path,
+        cwd=cwd,
+        changes_path=changes,
+        output=output,
+        only=only,
+        log=log,
+    )
