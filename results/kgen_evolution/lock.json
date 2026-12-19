@@ -1,0 +1,34 @@
+{
+  "config_sha256": "23bb8e041c35a2aed6140b614637aa49f880a5768c8a5ad761574b740c3aa79a",
+  "construction_script_sha256": "f26005bcd5ebce1c16528e800598e296a3f807c987976cc554a567d0b7a7132b",
+  "ontologies": [
+    {
+      "differences": [],
+      "elapsed_s": 53.00613069999963,
+      "excluded": [
+        {
+          "reason": "parse_failed",
+          "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun"
+        }
+      ],
+      "n_compared": 29,
+      "n_excluded": 1,
+      "n_units": 30,
+      "ontology": "pizza",
+      "rewritten": "C:\\Users\\maram\\Desktop\\onto-llm-lab\\results\\kgen_evolution\\lock\\pizza\\pizza.owl"
+    },
+    {
+      "differences": [],
+      "elapsed_s": 662.6239992000046,
+      "excluded": [],
+      "n_compared": 30,
+      "n_excluded": 0,
+      "n_units": 30,
+      "ontology": "wine",
+      "rewritten": "C:\\Users\\maram\\Desktop\\onto-llm-lab\\results\\kgen_evolution\\lock\\wine\\wine.owl"
+    }
+  ],
+  "passed": true,
+  "protocol_sha256": "6aa6b796f9658e71b103c02a69e8cbcf3132a63896466819b1522a7f3546dba2",
+  "validation_timeout_s": 600.0
+}

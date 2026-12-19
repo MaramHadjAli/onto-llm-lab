@@ -14,4 +14,4 @@ num_ctx: 16384
 n_individuals: 5
 validation_timeout_s: 600
 # Written before the first run that generates or times anything, as in the other configs.
-concurrent_activity: null
+concurrent_activity: "none; Docker and virtual machines closed, no other Ollama use"

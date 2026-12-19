@@ -231,3 +231,5 @@ results/phase2a_tiny/
 results/kgen_main_stalled/
 
 results/kgen_llama_stalled/
+
+results/kgen_evolution/lock/
