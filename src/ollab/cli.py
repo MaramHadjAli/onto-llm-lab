@@ -139,6 +139,19 @@ def evolution_candidates(
     typer.echo(f"wrote {run_candidates(config, output)}")
 
 
+@evolution_app.command("changes")
+def evolution_changes(
+    config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],
+    output: Annotated[
+        Path | None, typer.Option("--output", help="Default: <output>/changes.json.")
+    ] = None,
+) -> None:
+    """Draw the changes (docs/evolution.md) and write changes.json. HermiT on O' only."""
+    from ollab.evolution.commands import run_changes
+
+    typer.echo(f"wrote {run_changes(config, output, log=typer.echo)}")
+
+
 @evolution_app.command("lock")
 def evolution_lock(
     config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],

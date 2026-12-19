@@ -1,5 +1,5 @@
 {
-  "config_sha256": "bf2dfe13dbc27c2b36bb76700ae187dded895459542c66acbf104fd09781eb34",
+  "config_sha256": "23bb8e041c35a2aed6140b614637aa49f880a5768c8a5ad761574b740c3aa79a",
   "notes": [
     "Counts are those of the candidate lists before any draw and before the acceptance filter. No validation result was read.",
     "A targeted count does not subtract the uniform changes of the same ontology, which are not drawn yet.",
@@ -117,7 +117,7 @@
       "start_sha256": "08b560ea06e835ded6cf0271102abab433fd51f6be5ea7757da534ab26f144a9"
     }
   },
-  "protocol_sha256": "c5c048cbccc84ba15bc8694822011780fd1fcbf79393e8acd88663a636dd9f22",
+  "protocol_sha256": "6aa6b796f9658e71b103c02a69e8cbcf3132a63896466819b1522a7f3546dba2",
   "short_lists": [
     "pizza/uniform/functional"
   ]

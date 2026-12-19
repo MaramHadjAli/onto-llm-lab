@@ -2,16 +2,19 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
 from ollab.core.ontology import load_ontology
-from ollab.evolution.candidates import NEEDED, STRATA, compute_candidates
+from ollab.evolution.candidates import NEEDED, STRATA, _ancestor_map, compute_candidates
 from ollab.evolution.config import EvolutionConfig, load_config, resolve, sha256_file
+from ollab.evolution.draw import SEED, draw_ontology, make_acceptor
 from ollab.evolution.lock import LockResult, run_lock
 from ollab.evolution.start import StartingState, load_starting_state
+from ollab.kgen.validate_owl import check_consistency
 
 
 def candidates_document(
@@ -107,3 +110,150 @@ def run_lock_command(
         encoding="utf-8",
     )
     return result, destination
+
+
+class ChangesError(RuntimeError):
+    """The inputs of the draw are missing, stale, or do not match the protocol."""
+
+
+def changes_document(
+    config: EvolutionConfig,
+    *,
+    config_path: Path,
+    cwd: Path | None = None,
+    load: Callable[..., StartingState] | None = None,
+    check: Callable[..., Any] | None = None,
+    make_accept: Callable[..., Any] | None = None,
+    log: Callable[[str], None] | None = None,
+) -> dict[str, Any]:
+    """Draw the changes. Only the ontologies and the stored graphs' types are read.
+
+    Refuses to run when ``lock.json`` is missing or failed, when ``candidates.json`` is missing,
+    or when its counts differ from the lists recomputed now. No graph is validated and no
+    validation result of a graph is read.
+    """
+    load = load or load_starting_state
+    check = check or check_consistency
+    make_accept = make_accept or make_acceptor
+    say = log or (lambda _text: None)
+    output = resolve(config.output, cwd)
+    candidates_path = output / "candidates.json"
+    lock_path = output / "lock.json"
+    if not candidates_path.is_file():
+        raise ChangesError(f"missing {candidates_path}: run `ollab evolution candidates` first")
+    if not lock_path.is_file():
+        raise ChangesError(f"missing {lock_path}: the lock must pass before any draw")
+    lock = json.loads(lock_path.read_text(encoding="utf-8"))
+    if lock.get("passed") is not True:
+        raise ChangesError("the lock did not pass: no draw is made")
+    stored = json.loads(candidates_path.read_text(encoding="utf-8"))
+    protocol = resolve(Path("docs/evolution.md"), cwd)
+
+    scans: list[Any] = []
+    baselines: dict[str, Any] = {}
+    delete_by_ontology: dict[str, dict[str, str]] = {}
+    for relative in config.ontologies:
+        source = resolve(relative, cwd)
+        state = load(config, source, cwd=cwd)
+        ontology = load_ontology(source)
+        found = compute_candidates(ontology, [unit.graph() for unit in state.units])
+        _check_counts(state.ontology, found, stored)
+        delete_kinds = {a.axiom_id: a.kind.value for a in ontology.axioms()}
+        baseline = check(source, timeout_s=config.validation_timeout_s)
+        if baseline.consistent is not True:
+            raise ChangesError(f"{state.ontology}: HermiT on O gave {baseline.consistent}")
+        base = frozenset(baseline.unsatisfiable_classes)
+        baselines[state.ontology] = sorted(base)
+        delete_by_ontology[state.ontology] = delete_kinds
+        accept = make_accept(source, base, config.validation_timeout_s)
+        say(f"{state.ontology}: drawing")
+        scans.extend(
+            draw_ontology(
+                found,
+                state.ontology,
+                delete_kinds,
+                accept,
+                _ancestor_map(ontology.axioms()),
+                say,
+            )
+        )
+
+    changes: list[dict[str, Any]] = []
+    for stratum in STRATA:
+        for scan in scans:
+            if scan.stratum != stratum:
+                continue
+            for item in scan.kept:
+                digest = hashlib.sha256(
+                    json.dumps([scan.ontology, scan.stratum, item.axiom], sort_keys=True).encode(
+                        "utf-8"
+                    )
+                ).hexdigest()[:10]
+                changes.append(
+                    {
+                        "id": f"{scan.ontology}-{stratum}-{scan.type}-{digest}",
+                        "k": len(changes),
+                        "ontology": scan.ontology,
+                        "stratum": stratum,
+                        "type": scan.type,
+                        "sublist": scan.sublist,
+                        "axiom": item.axiom,
+                        "n_candidates": scan.n_candidates,
+                        "n_candidates_before_exclusion": scan.n_candidates_before_exclusion,
+                        "scan_index": item.scan_index,
+                        "rejected_before": [
+                            json.loads(r.model_dump_json()) for r in item.rejected_before
+                        ],
+                    }
+                )
+    return {
+        "baseline_unsatisfiable_classes": baselines,
+        "candidates_sha256": sha256_file(candidates_path),
+        "changes": changes,
+        "config_sha256": sha256_file(config_path),
+        "lock_sha256": sha256_file(lock_path),
+        "n_changes": len(changes),
+        "notes": [
+            "k counts the changes of the file from 0: uniform first (Pizza, then Wine), "
+            "then targeted (Pizza, then Wine), in drawing order.",
+            "rejected_before lists every candidate rejected earlier in the same scan.",
+            "The acceptance filter ran HermiT on O' alone. No graph and no graph "
+            "validation result was read.",
+        ],
+        "protocol_sha256": sha256_file(protocol) if protocol.is_file() else None,
+        "scans": [json.loads(scan.model_dump_json()) | {"short": scan.short} for scan in scans],
+        "seed": SEED,
+        "validation_timeout_s": config.validation_timeout_s,
+    }
+
+
+def _check_counts(ontology: str, found: Any, stored: dict[str, Any]) -> None:
+    entry = stored["ontologies"].get(ontology)
+    if entry is None:
+        raise ChangesError(f"{ontology} is not in candidates.json")
+    for stratum in STRATA:
+        for kind in NEEDED[stratum]:
+            expected = entry["candidates"][stratum][kind]["n_candidates"]
+            if found.count(stratum, kind) != expected:
+                raise ChangesError(
+                    f"{ontology}/{stratum}/{kind}: {found.count(stratum, kind)} candidates now, "
+                    f"{expected} in candidates.json"
+                )
+
+
+def run_changes(
+    config_path: Path,
+    output: Path | None = None,
+    cwd: Path | None = None,
+    log: Callable[[str], None] | None = None,
+) -> Path:
+    """Write ``changes.json`` (default: ``<config.output>/changes.json``)."""
+    config = load_config(config_path)
+    document = changes_document(config, config_path=config_path, cwd=cwd, log=log)
+    destination = resolve(output, cwd) if output else resolve(config.output, cwd) / "changes.json"
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(
+        json.dumps(document, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    return destination
