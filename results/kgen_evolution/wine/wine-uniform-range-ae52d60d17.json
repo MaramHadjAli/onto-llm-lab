@@ -1,0 +1,1966 @@
+{
+  "change": {
+    "axiom": {
+      "prop": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar",
+      "range_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire",
+      "type": "range"
+    },
+    "id": "wine-uniform-range-ae52d60d17",
+    "k": 17,
+    "n_candidates": 387,
+    "n_candidates_before_exclusion": 387,
+    "ontology": "wine",
+    "rejected_before": [],
+    "scan_index": 2,
+    "stratum": "uniform",
+    "sublist": null,
+    "type": "range"
+  },
+  "concurrent_activity": "none; Docker and virtual machines closed, no other Ollama use",
+  "elapsed_s_this_execution": 2870.4130418999994,
+  "excluded": [],
+  "hashes": {
+    "candidates_sha256_at_draw": "b3e954580a17d495a5eeaba86a59b10b76f34bfdbec11dbee1bb9121b60381a2",
+    "changes_sha256": "98053b6fb2d9bc29d307f1d2e33819246a019d50071ca4b28caf14a3d12624fb",
+    "config_sha256": "23bb8e041c35a2aed6140b614637aa49f880a5768c8a5ad761574b740c3aa79a",
+    "lock_passed": true,
+    "lock_sha256": "dc735edef6a4ca56a12ff7b14ebc644f52dca30cadfb98616d577051006abfba",
+    "protocol_sha256_at_draw": "6aa6b796f9658e71b103c02a69e8cbcf3132a63896466819b1522a7f3546dba2"
+  },
+  "n_excluded": 0,
+  "n_resumed_units": 0,
+  "n_units": 30,
+  "n_units_validated": 30,
+  "ontology_sha256": "bb1666593f9d7ba2ec9cb06dd4fcc17751ac8d523dc33ce22bcee6beeda778eb",
+  "s0": {
+    "baseline_O": {
+      "consistent": true,
+      "unsatisfiable_classes": []
+    },
+    "baseline_Oprime": {
+      "consistent": true,
+      "elapsed_s": 67.82558900000004,
+      "error": null,
+      "unsatisfiable_classes": []
+    },
+    "summary": {
+      "baseline_Oprime_elapsed_s": 67.82558900000004,
+      "inconsistent_O": [
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Chardonnay",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SweetRiesling",
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape"
+      ],
+      "n_inconsistent_O": 3,
+      "n_induced_violations": 12,
+      "n_invalidated": 12,
+      "n_not_invalidated": 18,
+      "n_status_null": 0,
+      "n_timeout_Oprime": 0,
+      "status_null": [],
+      "timeout_Oprime": [],
+      "validate_elapsed_s_total": 2800.7723920999997
+    },
+    "units": [
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 126.56227840000065,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 40,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4421811000065645,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#AlsatianWine",
+        "validate_elapsed_s": 127.00445950000721
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 71.49834920000285,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 16,
+        "resumed": false,
+        "shacl_elapsed_s": 0.3882642999960808,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Anjou",
+        "validate_elapsed_s": 71.88661349999893
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 64.29890259999956,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 22,
+        "resumed": false,
+        "shacl_elapsed_s": 0.6207864000025438,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Beaujolais",
+        "validate_elapsed_s": 64.91968900000211
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Less than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "More than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "More than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Less than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:Chardonnay5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "More than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "More than 1 values on ind:Chardonnay1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.6134145999967586,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 30,
+        "resumed": false,
+        "shacl_elapsed_s": 0.38504290000128094,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Chardonnay",
+        "validate_elapsed_s": 2.9984574999980396
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 67.77668539999286,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 7,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4833890000008978,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CotesDOr",
+        "validate_elapsed_s": 68.26007439999375
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 71.20511219999753,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 9,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5378725000045961,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#DryRiesling",
+        "validate_elapsed_s": 71.74298470000213
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:N5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 152.70986149999953,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 32,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5099573000043165,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#EarlyHarvest",
+        "validate_elapsed_s": 153.21981880000385
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 84.0045725999953,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 0,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4655449999991106,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#ItalianWine",
+        "validate_elapsed_s": 84.47011759999441
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 68.92554110000492,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 7,
+        "resumed": false,
+        "shacl_elapsed_s": 0.48798410000745207,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Margaux",
+        "validate_elapsed_s": 69.41352520001237
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 84.42073490000621,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 14,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5281815999915125,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Medoc",
+        "validate_elapsed_s": 84.94891649999772
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 107.35322950000409,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 16,
+        "resumed": false,
+        "shacl_elapsed_s": 0.3559184999903664,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Meritage",
+        "validate_elapsed_s": 107.70914799999446
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 66.61665680000442,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 14,
+        "resumed": false,
+        "shacl_elapsed_s": 0.3649256999924546,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Pauillac",
+        "validate_elapsed_s": 66.98158249999688
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 119.77591850000317,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 22,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4752734999929089,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#PinotBlanc",
+        "validate_elapsed_s": 120.25119199999608
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 296.3253293000016,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 30,
+        "resumed": false,
+        "shacl_elapsed_s": 0.6144645000022138,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBordeaux",
+        "validate_elapsed_s": 296.9397938000038
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 70.5738946999918,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 12,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5044344000052661,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBurgundy",
+        "validate_elapsed_s": 71.07832909999706
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Less than 1 values on ind:Riesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Less than 1 values on ind:Riesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:Riesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:Riesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 88.95705150000867,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 14,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5501684999908321,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Riesling",
+        "validate_elapsed_s": 89.5072199999995
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar>",
+            "Less than 1 values on ind:RoseWine5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 91.59419399999024,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 26,
+        "resumed": false,
+        "shacl_elapsed_s": 0.42374120000749826,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RoseWine",
+        "validate_elapsed_s": 92.01793519999774
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Less than 1 values on ind:SweetRiesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Less than 1 values on ind:SweetRiesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling1-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling2-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling3-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling4-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>",
+            "Less than 1 values on ind:SweetRiesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor>",
+            "Less than 1 values on ind:SweetRiesling5-><http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape>"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 2.405689599996549,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 15,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4718641000072239,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SweetRiesling",
+        "validate_elapsed_s": 2.877553700003773
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 88.75322920001054,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 17,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4723931999906199,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#TableWine",
+        "validate_elapsed_s": 89.22562240000116
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Region>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#locatedIn> must have explicit rdf:type <http://www.w3.org/2002/07/owl#Thing>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 113.60802529999637,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 12,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5381068999995477,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Tours",
+        "validate_elapsed_s": 114.14613219999592
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#yearValue> must have explicit rdf:type <http://www.w3.org/2001/XMLSchema#positiveInteger>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#yearValue> must have explicit rdf:type <http://www.w3.org/2001/XMLSchema#positiveInteger>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 101.27401910000481,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 26,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5466339999984484,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear",
+        "validate_elapsed_s": 101.82065310000326
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 114.9967961999937,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 13,
+        "resumed": false,
+        "shacl_elapsed_s": 0.36102450000180397,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBordeaux",
+        "validate_elapsed_s": 115.3578206999955
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasWineDescriptor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineDescriptor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasWineDescriptor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasWineDescriptor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineDescriptor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasWineDescriptor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 204.21661800000584,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 22,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5075663000025088,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBurgundy",
+        "validate_elapsed_s": 204.72418430000835
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 140.43866260000505,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 31,
+        "resumed": false,
+        "shacl_elapsed_s": 0.5045359999930952,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire",
+        "validate_elapsed_s": 140.94319859999814
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 77.66672630001267,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 14,
+        "resumed": false,
+        "shacl_elapsed_s": 0.7410209999943618,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteTableWine",
+        "validate_elapsed_s": 78.40774730000703
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 110.05325579999771,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 24,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4938579000008758,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteWine",
+        "validate_elapsed_s": 110.54711369999859
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 59.35098750000179,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 24,
+        "resumed": false,
+        "shacl_elapsed_s": 0.49240020000434015,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineDescriptor",
+        "validate_elapsed_s": 59.84338770000613
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.35384399999748,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 31,
+        "resumed": false,
+        "shacl_elapsed_s": 0.3753052999963984,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape",
+        "validate_elapsed_s": 2.7291492999938782
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 60.84878949999984,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 8,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4798110999981873,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineTaste",
+        "validate_elapsed_s": 61.328600599998026
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasBody> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineBody>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineColor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasFlavor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineFlavor>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineSugar>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear>.",
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasColor> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasVintageYear> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Vintage>.",
+            "Every subject of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#madeFromGrape> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 74.9793093999906,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar> must have explicit rdf:type <http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 28,
+        "resumed": false,
+        "shacl_elapsed_s": 0.4920618000032846,
+        "status_reason": null,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Zinfandel",
+        "validate_elapsed_s": 75.47137119999388
+      }
+    ]
+  },
+  "s1": {
+    "change_signature": [
+      "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire",
+      "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+    ],
+    "change_signature_elapsed_s": 0.3030894999974407,
+    "scored_against_s0": {
+      "false_flags": [
+        "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire"
+      ],
+      "missed": [],
+      "n_flagged": 13,
+      "n_flagged_and_invalidated": 12,
+      "n_invalidated": 12,
+      "n_null_status": 0,
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "s0_unflagged_validate_s": 1569.972429699992,
+      "s1_elapsed_s": 0.40545360003306996,
+      "validation_s_saved": 1569.566976099959
+    },
+    "total_elapsed_s": 0.40545360003306996,
+    "units": [
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.005258899996988475,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#AlsatianWine"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.0038806000084150583,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Anjou"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.00386850000359118,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Beaujolais"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.004986199986888096,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Chardonnay"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0024524000036763027,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CotesDOr"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0030489000055240467,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#DryRiesling"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.003514199997880496,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#EarlyHarvest"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0016170000017154962,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#ItalianWine"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.002242699993075803,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Margaux"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.002757399997790344,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Medoc"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0026445999974384904,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Meritage"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0028615000046556816,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Pauillac"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0033387000003131106,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#PinotBlanc"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.004467700011446141,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBordeaux"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0028307000029599294,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RedBurgundy"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.004922500011161901,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Riesling"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.002799500012770295,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#RoseWine"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.0032161999988602474,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SweetRiesling"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0041674000094644725,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#TableWine"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.002381700003752485,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Tours"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0040683999977773055,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VintageYear"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0029168999899411574,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBordeaux"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.002802899995003827,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteBurgundy"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire"
+        ],
+        "signature_elapsed_s": 0.004206899990094826,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteLoire"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.003818700002739206,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteTableWine"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.0029193000082159415,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhiteWine"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0035889999999199063,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineDescriptor"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0035897000052500516,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineGrape"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.002132299996446818,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WineTaste"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#hasSugar"
+        ],
+        "signature_elapsed_s": 0.005062700001872145,
+        "target_class": "http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Zinfandel"
+      }
+    ]
+  },
+  "validation_timeout_s": 600.0
+}

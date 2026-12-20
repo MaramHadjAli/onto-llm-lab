@@ -1,0 +1,2419 @@
+{
+  "change": {
+    "axiom": {
+      "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin",
+      "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+      "type": "range"
+    },
+    "id": "pizza-targeted-range-245775ad93",
+    "k": 22,
+    "n_candidates": 67,
+    "n_candidates_before_exclusion": 68,
+    "ontology": "pizza",
+    "rejected_before": [
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetableTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 0
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 1
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 2
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SauceTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 26
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 3
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Food",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 4
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizza",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#InterestingPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 29
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 5
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Hot",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 56
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 6
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#InterestingPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 29
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 7
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe"
+          ],
+          "n_classes": 14
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 8
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 26
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 9
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 10
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isBaseOf",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#InterestingPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NamedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RealItalianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ThinAndCrispyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizzaEquivalent1",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizzaEquivalent2",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 36
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 12
+      },
+      {
+        "axiom": {
+          "prop": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness",
+          "range_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+          "type": "range"
+        },
+        "detail": {
+          "classes": [
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AnchoviesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AsparagusTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CajunSpiceTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CaperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Capricciosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Caprina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Fiorentina",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FishTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourCheesesTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FourSeasons",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruttiDiMare",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Giardiniera",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GoatsCheeseTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GorgonzolaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotGreenPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#HotSpicedBeefTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LeekTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Margherita",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MixedSeafoodTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Mushroom",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OliveTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Parmense",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmesanTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperonataTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PeperoniSausageTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PetitPoisTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PolloAdAstra",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrawnsTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PrinceCarlo",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#QuattroFormaggi",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RedOnionTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RocketTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Siciliana",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SlicedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SloppyGiuseppe",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Soho",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SultanaTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SundriedTomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SweetPepperTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TobascoPepperSauce",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#TomatoTopping",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#UnclosedPizza",
+            "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Veneziana"
+          ],
+          "n_classes": 64
+        },
+        "nested": null,
+        "reason": "new_unsatisfiable_classes",
+        "scan_index": 13
+      }
+    ],
+    "scan_index": 14,
+    "stratum": "targeted",
+    "sublist": null,
+    "type": "range"
+  },
+  "concurrent_activity": "none; Docker and virtual machines closed, no other Ollama use",
+  "elapsed_s_this_execution": 63.23310459998902,
+  "excluded": [
+    {
+      "ontology": "pizza",
+      "reason": "parse_failed",
+      "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Cajun"
+    }
+  ],
+  "hashes": {
+    "candidates_sha256_at_draw": "b3e954580a17d495a5eeaba86a59b10b76f34bfdbec11dbee1bb9121b60381a2",
+    "changes_sha256": "98053b6fb2d9bc29d307f1d2e33819246a019d50071ca4b28caf14a3d12624fb",
+    "config_sha256": "23bb8e041c35a2aed6140b614637aa49f880a5768c8a5ad761574b740c3aa79a",
+    "lock_passed": true,
+    "lock_sha256": "dc735edef6a4ca56a12ff7b14ebc644f52dca30cadfb98616d577051006abfba",
+    "protocol_sha256_at_draw": "6aa6b796f9658e71b103c02a69e8cbcf3132a63896466819b1522a7f3546dba2"
+  },
+  "n_excluded": 1,
+  "n_resumed_units": 0,
+  "n_units": 30,
+  "n_units_validated": 29,
+  "ontology_sha256": "0de2cd4df0bc09dfd9403df46ae7aa9d26ec31c32cc9a59c514f459c312a751c",
+  "s0": {
+    "baseline_O": {
+      "consistent": true,
+      "unsatisfiable_classes": [
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+      ]
+    },
+    "baseline_Oprime": {
+      "consistent": true,
+      "elapsed_s": 1.7549967000086326,
+      "error": null,
+      "unsatisfiable_classes": [
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#CheeseyVegetableTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#IceCream"
+      ]
+    },
+    "summary": {
+      "baseline_Oprime_elapsed_s": 1.7549967000086326,
+      "inconsistent_O": [
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruitTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SauceTopping",
+        "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianTopping"
+      ],
+      "n_inconsistent_O": 11,
+      "n_induced_violations": 5,
+      "n_invalidated": 5,
+      "n_not_invalidated": 24,
+      "n_status_null": 0,
+      "n_timeout_Oprime": 0,
+      "status_null": [],
+      "timeout_Oprime": [],
+      "validate_elapsed_s_total": 60.50470809993567
+    },
+    "units": [
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 2.4346600999997463,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 7,
+        "resumed": false,
+        "shacl_elapsed_s": 0.21813429999747314,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+        "validate_elapsed_s": 2.6527943999972194
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :HotGreenPepperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :JalapenoPepperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :HotGreenPepperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :JalapenoPepperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :PeperoniSausageTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 2.7165121999860276,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 11,
+        "resumed": false,
+        "shacl_elapsed_s": 0.22776579999481328,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot",
+        "validate_elapsed_s": 2.944277999980841
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.842178499995498,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.33465390000492334,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping",
+        "validate_elapsed_s": 2.1768324000004213
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.096315799979493,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 9,
+        "resumed": false,
+        "shacl_elapsed_s": 0.226360200002091,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping",
+        "validate_elapsed_s": 1.322675999981584
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :DeepPanBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]",
+            "More than 1 values on :ThinAndCrispyBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :DeepPanBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]",
+            "More than 1 values on :ThinAndCrispyBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 2.698312699998496,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 28,
+        "resumed": false,
+        "shacl_elapsed_s": 0.31674509998993017,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Food",
+        "validate_elapsed_s": 3.0150577999884263
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.1126112999918405,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.2654591999889817,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruitTopping",
+        "validate_elapsed_s": 1.3780704999808222
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.115633200010052,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 9,
+        "resumed": false,
+        "shacl_elapsed_s": 0.2118598000088241,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping",
+        "validate_elapsed_s": 1.327493000018876
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.109023299999535,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 3,
+        "resumed": false,
+        "shacl_elapsed_s": 0.28102050002780743,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping",
+        "validate_elapsed_s": 1.3900438000273425
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :HamTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MushroomTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :OliveTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :HamTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MushroomTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :OliveTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.477141000010306,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.20770669999183156,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine",
+        "validate_elapsed_s": 2.6848477000021376
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 3.1579158999957144,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.2634282000071835,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza",
+        "validate_elapsed_s": 3.421344100002898
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.0988155000086408,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 9,
+        "resumed": false,
+        "shacl_elapsed_s": 0.31949719999101944,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping",
+        "validate_elapsed_s": 1.4183126999996603
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.7927026000106707,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.16123509997851215,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping",
+        "validate_elapsed_s": 1.9539376999891829
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :AnchoviesTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :CaperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :OliveTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :AnchoviesTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :CaperTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :OliveTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.5772505000059027,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.26391740000690334,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana",
+        "validate_elapsed_s": 2.841167900012806
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :ChickenTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :DeepPanBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]",
+            "More than 1 values on :ThinAndCrispyBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :ChickenTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :DeepPanBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]",
+            "More than 1 values on :ThinAndCrispyBase->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasBase> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 3.9629184999794234,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 27,
+        "resumed": false,
+        "shacl_elapsed_s": 0.3064271000039298,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza",
+        "validate_elapsed_s": 4.269345599983353
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :PineKernels->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isToppingOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :PineKernels->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.1088405000045896,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.20996629999717698,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping",
+        "validate_elapsed_s": 1.3188068000017665
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.7904715000186116,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.19579729999531992,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping",
+        "validate_elapsed_s": 1.9862688000139315
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.8543765000067651,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.25350849999813363,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping",
+        "validate_elapsed_s": 2.1078850000048988
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.7448938000015914,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 0,
+        "resumed": false,
+        "shacl_elapsed_s": 0.19559789999038912,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PepperTopping",
+        "validate_elapsed_s": 1.9404916999919806
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :PineKernels->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :PineKernels->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.1028539999970235,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 7,
+        "resumed": false,
+        "shacl_elapsed_s": 0.20723120000911877,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels",
+        "validate_elapsed_s": 1.3100852000061423
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isBaseOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isBaseOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isBaseOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#isBaseOf> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaBase>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": true,
+        "hermit_elapsed_s": 1.1352094000030775,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": true,
+          "shacl_part": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American>."
+          ],
+          "size": 1,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": true,
+        "n_violations_Oprime": 3,
+        "resumed": false,
+        "shacl_elapsed_s": 0.20306619998882525,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza",
+        "validate_elapsed_s": 1.3382755999919027
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>.",
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.106856800004607,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 12,
+        "resumed": false,
+        "shacl_elapsed_s": 0.23778939998010173,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping",
+        "validate_elapsed_s": 1.3446461999847088
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :GorgonzolaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "More than 1 values on :GorgonzolaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :MozzarellaTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :TomatoTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.4998146000143606,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 6,
+        "resumed": false,
+        "shacl_elapsed_s": 0.24076899999636225,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa",
+        "validate_elapsed_s": 2.740583600010723
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.8069774999748915,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.20570970000699162,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping",
+        "validate_elapsed_s": 2.012687199981883
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.1092317999864463,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.27646330001880415,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SauceTopping",
+        "validate_elapsed_s": 1.3856951000052504
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.1145697999745607,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.2791715000057593,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent",
+        "validate_elapsed_s": 2.39374129998032
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasSpiciness> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Spiciness>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.822138100018492,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 1,
+        "resumed": false,
+        "shacl_elapsed_s": 0.19094329999643378,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping",
+        "validate_elapsed_s": 2.0130814000149257
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 2.053787700016983,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 15,
+        "resumed": false,
+        "shacl_elapsed_s": 0.24902920000022277,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizza",
+        "validate_elapsed_s": 2.3028169000172056
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :CheeseTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :FruitTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :HerbSpiceTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :NutTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :SauceTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :VegetableTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": true,
+          "error": null,
+          "inconsistent": false,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>.",
+            "More than 1 values on :CheeseTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :FruitTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :HerbSpiceTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :NutTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :SauceTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]",
+            "More than 1 values on :VegetableTopping->[ sh:inversePath <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> ]"
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.9199860999942757,
+        "inconsistent_O": false,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": false,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 17,
+        "resumed": false,
+        "shacl_elapsed_s": 0.24069589999271557,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizzaEquivalent2",
+        "validate_elapsed_s": 2.1606819999869913
+      },
+      {
+        "against_O": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "against_Oprime": {
+          "baseline_finished": true,
+          "consistent": false,
+          "error": null,
+          "inconsistent": true,
+          "messages": [
+            "Every object of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping>.",
+            "Every subject of <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasTopping> must have explicit rdf:type <https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza>."
+          ],
+          "new_unsatisfiable": []
+        },
+        "flagged": false,
+        "hermit_elapsed_s": 1.10511159998714,
+        "inconsistent_O": true,
+        "induced": {
+          "inconsistency_part": 0,
+          "inconsistent_O": true,
+          "invalidated": false,
+          "shacl_part": [],
+          "size": 0,
+          "status_reason": null,
+          "unsatisfiability_part": []
+        },
+        "invalidated": false,
+        "n_violations_Oprime": 10,
+        "resumed": false,
+        "shacl_elapsed_s": 0.24764809999032877,
+        "status_reason": null,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianTopping",
+        "validate_elapsed_s": 1.3527596999774687
+      }
+    ]
+  },
+  "s1": {
+    "change_signature": [
+      "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+      "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+    ],
+    "change_signature_elapsed_s": 0.21656100000836886,
+    "scored_against_s0": {
+      "false_flags": [],
+      "missed": [],
+      "n_flagged": 5,
+      "n_flagged_and_invalidated": 5,
+      "n_invalidated": 5,
+      "n_null_status": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "s0_unflagged_validate_s": 46.28495669999393,
+      "s1_elapsed_s": 0.2418878999305889,
+      "validation_s_saved": 46.04306880006334
+    },
+    "total_elapsed_s": 0.2418878999305889,
+    "units": [
+      {
+        "flagged": true,
+        "shared_names": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American",
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+        ],
+        "signature_elapsed_s": 0.0014125999878160655,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#American"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+        ],
+        "signature_elapsed_s": 0.0014930999896023422,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#AmericanHot"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0009583999926690012,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ArtichokeTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0012361000117380172,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ChickenTopping"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+        ],
+        "signature_elapsed_s": 0.001288700004806742,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Food"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.00042910000775009394,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#FruitTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0005105999880470335,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#GarlicTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0012405999877955765,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#JalapenoPepperTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0013192000042181462,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#LaReine"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0008580999856349081,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MeatyPizza"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0008888999873306602,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MozzarellaTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0005437000072561204,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#MushroomTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0006376999954227358,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Napoletana"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+        ],
+        "signature_elapsed_s": 0.0007440999906975776,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NonVegetarianPizza"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0006113999988883734,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#NutTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0005341999931260943,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#OnionTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0007426999800372869,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#ParmaHamTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.00043700000969693065,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PepperTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.00046460001613013446,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PineKernels"
+      },
+      {
+        "flagged": true,
+        "shared_names": [
+          "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#hasCountryOfOrigin"
+        ],
+        "signature_elapsed_s": 0.0010442999773658812,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Pizza"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0005449999880511314,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#PizzaTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0005258000164758414,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#Rosa"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.00046350000775419176,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#RosemaryTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0004566999850794673,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SauceTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.000877300015417859,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpicyPizzaEquivalent"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0011233999975956976,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#SpinachTopping"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0014241999888326973,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizza"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0014645000046584755,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianPizzaEquivalent2"
+      },
+      {
+        "flagged": false,
+        "shared_names": [],
+        "signature_elapsed_s": 0.0010514000023249537,
+        "target_class": "https://raw.githubusercontent.com/owlcs/pizza-ontology/refs/heads/master/pizza.owl#VegetarianTopping"
+      }
+    ]
+  },
+  "validation_timeout_s": 600.0
+}
