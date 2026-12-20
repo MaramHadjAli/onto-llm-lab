@@ -178,6 +178,45 @@ def evolution_s0s1(
         typer.echo(f"{status}: {change_id} -> {path}")
 
 
+@evolution_app.command("s2s3")
+def evolution_s2s3(
+    config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],
+    output: Annotated[
+        Path | None, typer.Option("--output", help="Default: the config's output folder.")
+    ] = None,
+    changes: Annotated[
+        Path | None, typer.Option("--changes", help="Default: <output>/changes.json.")
+    ] = None,
+    only: Annotated[
+        list[str] | None,
+        typer.Option("--only", help="Run only this change id. Repeat for several."),
+    ] = None,
+    cache_dir: Annotated[
+        Path | None,
+        typer.Option("--cache-dir", help="LLM cache folder. Default: LLM_CACHE_DIR or cache/llm."),
+    ] = None,
+    max_units: Annotated[
+        int | None,
+        typer.Option(
+            "--max-units", min=1, help="Treat only the first N invalidated units (trial)."
+        ),
+    ] = None,
+) -> None:
+    """S2, S2c and S3 on the units that S0 invalidated, one file per change. Calls Ollama.
+
+    The S0 files are read from the config's output folder. A change without an invalidated unit
+    is skipped and recorded. Resumable: a finished change is skipped and an interrupted one keeps
+    its archived calls and validations.
+    """
+    from ollab.evolution.commands import run_s2s3_command
+
+    done = run_s2s3_command(
+        config, output, changes, tuple(only or ()), cache_dir, max_units, log=typer.echo
+    )
+    for change_id, status, path in done:
+        typer.echo(f"{status}: {change_id} -> {path}")
+
+
 @evolution_app.command("lock")
 def evolution_lock(
     config: Annotated[Path, typer.Option("--config", help="YAML Phase 3 config.")],

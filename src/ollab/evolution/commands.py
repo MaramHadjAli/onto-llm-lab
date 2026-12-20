@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import time
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
@@ -278,5 +280,77 @@ def run_s0s1_command(
         changes_path=changes,
         output=output,
         only=only,
+        log=log,
+    )
+
+
+LLM_TIMEOUT_S = 600.0
+KEEP_ALIVE = -1
+
+
+def default_cache_dir(cwd: Path | None = None) -> Path:
+    """``LLM_CACHE_DIR`` or ``cache/llm``, as ``ollab kgen run`` reads it."""
+    configured = Path(os.environ.get("LLM_CACHE_DIR", "cache/llm"))
+    return configured if configured.is_absolute() else (cwd or Path.cwd()) / configured
+
+
+def run_s2s3_command(
+    config_path: Path,
+    output: Path | None = None,
+    changes: Path | None = None,
+    only: tuple[str, ...] = (),
+    cache_dir: Path | None = None,
+    max_units: int | None = None,
+    cwd: Path | None = None,
+    log: Callable[[str], None] | None = None,
+) -> list[tuple[str, str, Path]]:
+    """S2, S2c and S3 for the invalidated units of each change, with the Ollama model of the config.
+
+    ``cache_dir`` defaults to ``cache/llm`` (or ``LLM_CACHE_DIR``). It is the only place where a
+    completion is cached. The provider is Ollama, with the same context size as the starting state.
+    """
+    from ollab.core.llm import LLMRequest, make_client
+    from ollab.evolution.treat import run_treatments
+
+    config = load_config(config_path)
+    cache = resolve(cache_dir, cwd) if cache_dir else default_cache_dir(cwd)
+    client = make_client(
+        "ollama",
+        cache_dir=cache,
+        num_ctx=config.num_ctx,
+        timeout_s=LLM_TIMEOUT_S,
+        keep_alive=KEEP_ALIVE,
+    )
+    state = {"done": False}
+
+    def warmup() -> None:
+        """Load the model once, as ``ollab kgen run`` does. The text is not archived."""
+        if state["done"]:
+            return
+        state["done"] = True
+        started = time.perf_counter()
+        client.provider.complete(
+            LLMRequest(
+                model=config.model,
+                prompt="Reply with the single word ready.",
+                prompt_version=config.prompt_version,
+                temperature=config.temperature,
+                seed=0,
+                max_tokens=8,
+            )
+        )
+        if log:
+            log(f"warm-up of {config.model}: {time.perf_counter() - started:.1f} s")
+
+    return run_treatments(
+        config,
+        config_path=config_path,
+        client=client,
+        cwd=cwd,
+        changes_path=changes,
+        output=output,
+        only=only,
+        max_units=max_units,
+        warmup=warmup,
         log=log,
     )
